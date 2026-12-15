@@ -39,14 +39,14 @@ JSON report of anything in your stack that is now under active attack.
 
 | File | Purpose |
 |---|---|
-| `kev_monitor.py` | The monitor — fetch, filter, enrich, report (Python 3 stdlib + `requests`) |
+| `kev_monitor.py` | The monitor — fetch, filter, enrich, report (Python 3 stdlib only, no external deps) |
 | `watchlist.example.json` | Example watchlist showing the JSON format |
 | `README.md` | Setup + cron instructions |
 
 ## Quickstart
 
 ```bash
-pip install requests
+# No dependencies — Python 3 standard library only.
 
 # 1. Create your watchlist
 cp watchlist.example.json watchlist.json

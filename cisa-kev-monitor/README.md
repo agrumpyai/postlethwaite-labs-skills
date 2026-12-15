@@ -9,7 +9,7 @@ Built for Hermes Agent / any AI agent. Works everywhere Python 3 runs.
 ## Install
 
 ```bash
-pip install requests   # actually: no deps beyond stdlib + urllib!
+# No dependencies — Python 3 standard library only (urllib).
 ```
 
 The script uses only the Python standard library (`urllib`, `json`,
