@@ -1,0 +1,12 @@
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local runtime config / state (keep the *.example files)
+watchlist.json
+config.json
+baseline.json
+
+# OS cruft
+.DS_Store
