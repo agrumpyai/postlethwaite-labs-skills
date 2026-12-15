@@ -8,7 +8,7 @@ and custom endpoints. Handles auth, timeouts, and graceful failure.
 Usage:
     python3 probe.py <provider> <base_url> [api_key] [model]
     python3 probe.py ollama http://localhost:11434
-    python3 probe.py custom http://192.168.1.50:1234/v1 sk-xxx gpt-oss-20b
+    python3 probe.py custom http://192.0.2.50:1234/v1 sk-xxx gpt-oss-20b
 
 Exit codes:
     0 = endpoint reachable, model found (or no model specified)
@@ -200,7 +200,7 @@ def main():
         print("  python3 probe.py ollama http://localhost:11434", file=sys.stderr)
         print("  python3 probe.py ollama http://localhost:11434 '' llama3", file=sys.stderr)
         print("  python3 probe.py lmstudio http://localhost:1234/v1 sk-xxx model-name", file=sys.stderr)
-        print("  python3 probe.py openrouter https://openrouter.ai/api/v1 \$OPENROUTER_API_KEY", file=sys.stderr)
+        print("  python3 probe.py openrouter https://openrouter.ai/api/v1 $OPENROUTER_API_KEY", file=sys.stderr)
         sys.exit(2)
 
     provider = sys.argv[1]

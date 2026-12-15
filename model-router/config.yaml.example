@@ -61,7 +61,7 @@ routers:
   # - name: remote-server
   #   provider: custom
   #   model: my-custom-model
-  #   base_url: http://192.168.1.100:5000/v1
+  #   base_url: http://198.51.100.100:5000/v1
   #   tier: cloud
   #   api_key_env: REMOTE_API_KEY
 
