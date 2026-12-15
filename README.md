@@ -12,14 +12,16 @@ late night — [**buy me a coffee**](https://buymeacoffee.com/postlethwaite) ☕
 
 Your support funds more free skills and keeps the marketplace growing.
 
-## 📦 Skills
+## 📦 Skills (11)
 
 | Skill | Category | Description |
 |---|---|---|
 | [Model Router](model-router/) | AI Agents & LLM Ops | Route AI tasks across cloud and local LLM providers with automatic fallback. GPU-agnostic detection. |
 | [CISA KEV Vulnerability Monitor](cisa-kev-monitor/) | Security & Compliance | Watch the CISA Known Exploited Vulnerabilities catalog against your own stack. EPSS-enriched alerts. |
-| [Daily Briefing Pipeline](hermes-briefing-pipeline/) | Productivity | Automated branded PDF briefings via cron — scrape, summarise, PDF, email. |
+| [Daily Briefing Pipeline](daily-briefing-pipeline/) | Productivity | Automated branded PDF briefings via cron — scrape, summarise, PDF, email. |
 | [Threat Feed Aggregator](threat-feed-aggregator/) | Security & Compliance | Dedupe cyber threat news from 5 trusted sources into one clean briefing. |
+| [SOC Security Ops](soc-security-ops/) | Security & Compliance | Three-workflow SOC bundle: CISA KEV monitoring, threat-news aggregation, and update triage — zero API keys. |
+| [OpenRouter Cost Watch](openrouter-cost-watch/) | AI Agents & LLM Ops | Watch OpenRouter model prices and get alerted when token costs shift past your threshold. |
 | [Agensi Publisher](agensi-publisher/) | Developer Tools | Publish AI agent skills to the Agensi marketplace end-to-end. A meta-skill for creators. |
 | [Update Checker](update-checker/) | Developer Tools | Check whether software updates are worth installing — release notes, security context, and a clear verdict. |
 | [Chat Games](chat-games/) | Entertainment | Play 20 Questions, hangman, trivia, riddles, text adventures, and more with your agent. |
